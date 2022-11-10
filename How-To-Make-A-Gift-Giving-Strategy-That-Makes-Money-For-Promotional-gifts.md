@@ -1,7 +1,7 @@
 Check your work calendar for upcoming events where you could give a gift. The first thing that comes to mind is a big holiday. Then, think about the business events you have planned, like state-of-the-business meetings or annual parties, and think about adding a Promotional gifts to show your employees how much you appreciate them. Here is where you can find out more.If you want more infromation visit here https://thecoffiecutters.com/.
 
 
-## **People In Charge Should Be Asked What They Think.**
+ **People In Charge Should Be Asked What They Think.**
 You should talk to managers about how you can use gifts to keep employees and make them more useful outside of work. Some departments may want to say thank you to their employees at their weekly meetings. If a department is trying to build a stronger team, it might be a good idea to give the people who take part in the activity something.
 
 **## Look At How You Talk To Your Customers.**
